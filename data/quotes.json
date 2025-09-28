@@ -1,0 +1,332 @@
+[
+  {
+    "quote": "The only thing we have to fear is fear itself.",
+    "author": "Franklin D. Roosevelt",
+    "role": "32nd President of the United States",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/FDR-April-11-1945.jpg/250px-FDR-April-11-1945.jpg"
+  },
+  {
+    "quote": "Injustice anywhere is a threat to justice everywhere.",
+    "author": "Martin Luther King Jr.",
+    "role": "Civil Rights Leader",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Martin_Luther_King%2C_Jr..jpg/250px-Martin_Luther_King%2C_Jr..jpg"
+  },
+  {
+    "quote": "That's one small step for a man, one giant leap for mankind.",
+    "author": "Neil Armstrong",
+    "role": "Astronaut",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIfZ0fFwNxixe_tzWVncC894bFptWQeR1wdA&s"
+  },
+  {
+    "quote": "Imagination is more important than knowledge.",
+    "author": "Albert Einstein",
+    "role": "Theoretical Physicist",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Albert_Einstein_sticks_his_tongue.jpg/250px-Albert_Einstein_sticks_his_tongue.jpg"
+  },
+  {
+    "quote": "Education is the most powerful weapon which you can use to change the world.",
+    "author": "Nelson Mandela",
+    "role": "Former President of South Africa",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Nelson_Mandela_1994.jpg/960px-Nelson_Mandela_1994.jpg"
+  },
+  {
+    "quote": "The unexamined life is not worth living.",
+    "author": "Socrates",
+    "role": "Philosopher",
+    "image": "https://www.singularityweblog.com/wp-content/uploads/2009/10/socrates-drawing.jpg"
+  },
+  {
+    "quote": "An eye for an eye only ends up making the whole world blind.",
+    "author": "Mahatma Gandhi",
+    "role": "Indian Independence Leader",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_F_nLbFmr5xy_YL8Q7CLRr3x381EkYneqsg&s"
+  },
+  {
+    "quote": "The future belongs to those who believe in the beauty of their dreams.",
+    "author": "Eleanor Roosevelt",
+    "role": "Former First Lady of the United States",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/CT_74-53_%28cropped%29.jpg"
+  },
+  {
+    "quote": "Give me liberty, or give me death!",
+    "author": "Patrick Henry",
+    "role": "American Founding Father",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/b/b1/Patrick_Henry_by_Thomas_Sully.jpg](https://upload.wikimedia.org/wikipedia/commons/b/b1/Patrick_Henry_by_Thomas_Sully.jpg)"
+  },
+  {
+    "quote": "Float like a butterfly, sting like a bee.",
+    "author": "Muhammad Ali",
+    "role": "Professional Boxer",
+    "image": "https://cdn.britannica.com/86/192386-050-D7F3126D/Muhammad-Ali-American.jpg"
+  },
+  {
+    "quote": "The power of imagination makes us infinite.",
+    "author": "John Muir",
+    "role": "Naturalist / Conservationist",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/8/89/John_Muir_c1902.jpg](https://upload.wikimedia.org/wikipedia/commons/8/89/John_Muir_c1902.jpg)"
+  },
+  {
+    "quote": "The journey of a thousand miles begins with a single step.",
+    "author": "Lao Tzu",
+    "role": "Philosopher",
+    "image": "https://econation.one/wp-content/uploads/2023/03/Lao_Tzu-01-jpeg.webp"
+  },
+  {
+    "quote": "The greatest wealth is to live content with little.",
+    "author": "Plato",
+    "role": "Philosopher",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/9/99/Plato_Silanion_Musei_Capitolini_MC1377.jpg](https://upload.wikimedia.org/wikipedia/commons/9/99/Plato_Silanion_Musei_Capitolini_MC1377.jpg)"
+  },
+  {
+    "quote": "To improve is to change; to be perfect is to change often.",
+    "author": "Winston Churchill",
+    "role": "Prime Minister of the United Kingdom",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Sir_Winston_Churchill_-_19086236948.jpg/960px-Sir_Winston_Churchill_-_19086236948.jpg"
+  },
+  {
+    "quote": "The ballot is stronger than the bullet.",
+    "author": "Abraham Lincoln",
+    "role": "16th President of the United States",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/a/a3/Abraham_Lincoln_O-77_matte_collodion_print.jpg](https://upload.wikimedia.org/wikipedia/commons/a/a3/Abraham_Lincoln_O-77_matte_collodion_print.jpg)"
+  },
+  {
+    "quote": "Turn your wounds into wisdom.",
+    "author": "Oprah Winfrey",
+    "role": "Media Executive & Philanthropist",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/8/8a/Oprah_in_2014.jpg](https://upload.wikimedia.org/wikipedia/commons/8/8a/Oprah_in_2014.jpg)"
+  },
+  {
+    "quote": "Be the change that you wish to see in the world.",
+    "author": "Mahatma Gandhi",
+    "role": "Indian Independence Leader",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/d/d1/Portrait_Gandhi.jpg](https://upload.wikimedia.org/wikipedia/commons/d/d1/Portrait_Gandhi.jpg)"
+  },
+  {
+    "quote": "A person who never made a mistake never tried anything new.",
+    "author": "Albert Einstein",
+    "role": "Theoretical Physicist",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/d/d3/Albert_Einstein_Head.jpg](https://upload.wikimedia.org/wikipedia/commons/d/d3/Albert_Einstein_Head.jpg)"
+  },
+  {
+    "quote": "Do what you can, with what you have, where you are.",
+    "author": "Theodore Roosevelt",
+    "role": "26th President of the United States",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/1/1e/President_Roosevelt](https://upload.wikimedia.org/wikipedia/commons/1/1e/President_Roosevelt)*-*Pach_Bros_1905.jpg"
+  },
+  {
+    "quote": "The best way to predict the future is to create it.",
+    "author": "Peter Drucker",
+    "role": "Management Consultant",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/6/66/Peter_F](https://upload.wikimedia.org/wikipedia/commons/6/66/Peter_F).*Drucker.jpg"
+  },
+  {
+    "quote": "Not everything that is faced can be changed, but nothing can be changed until it is faced.",
+    "author": "James Baldwin",
+    "role": "Writer & Social Critic",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/8/86/James_Baldwin_1963.jpg](https://upload.wikimedia.org/wikipedia/commons/8/86/James_Baldwin_1963.jpg)"
+  },
+  {
+    "quote": "What we think, we become.",
+    "author": "Buddha",
+    "role": "Spiritual Teacher",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/9/90/Buddha_Patanjali.jpg](https://upload.wikimedia.org/wikipedia/commons/9/90/Buddha_Patanjali.jpg)"
+  },
+  {
+    "quote": "Courage is grace under pressure.",
+    "author": "Ernest Hemingway",
+    "role": "Author & Journalist",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/0/0c/Ernest_Hemingway_1923.jpg](https://upload.wikimedia.org/wikipedia/commons/0/0c/Ernest_Hemingway_1923.jpg)"
+  },
+  {
+    "quote": "A room without books is like a body without a soul.",
+    "author": "Marcus Tullius Cicero",
+    "role": "Roman Statesman & Orator",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/5/5f/Marcus_Tullius_Cicero.jpg](https://upload.wikimedia.org/wikipedia/commons/5/5f/Marcus_Tullius_Cicero.jpg)"
+  },
+  {
+    "quote": "Do not go where the path may lead, go instead where there is no path and leave a trail.",
+    "author": "Ralph Waldo Emerson",
+    "role": "Essayist & Philosopher",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/9/90/Ralph_Waldo_Emerson_ca1857_retouched.jpg](https://upload.wikimedia.org/wikipedia/commons/9/90/Ralph_Waldo_Emerson_ca1857_retouched.jpg)"
+  },
+  {
+    "quote": "The only true wisdom is in knowing you know nothing.",
+    "author": "Socrates",
+    "role": "Philosopher",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/1/12/Socrates_Louvre.jpg](https://upload.wikimedia.org/wikipedia/commons/1/12/Socrates_Louvre.jpg)"
+  },
+  {
+    "quote": "The measure of intelligence is the ability to change.",
+    "author": "Albert Einstein",
+    "role": "Theoretical Physicist",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/d/d3/Albert_Einstein_Head.jpg](https://upload.wikimedia.org/wikipedia/commons/d/d3/Albert_Einstein_Head.jpg)"
+  },
+  {
+    "quote": "Act as if what you do makes a difference. It does.",
+    "author": "William James",
+    "role": "Philosopher & Psychologist",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/6/64/William_James_bain.jpg](https://upload.wikimedia.org/wikipedia/commons/6/64/William_James_bain.jpg)"
+  },
+  {
+    "quote": "If you want to lift yourself up, lift up someone else.",
+    "author": "Booker T. Washington",
+    "role": "Educator & Author",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/8/80/Booker_T_Washington_cph.3b12073.jpg](https://upload.wikimedia.org/wikipedia/commons/8/80/Booker_T_Washington_cph.3b12073.jpg)"
+  },
+  {
+    "quote": "He who has a why to live can bear almost any how.",
+    "author": "Friedrich Nietzsche",
+    "role": "Philosopher",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/1/1c/Friedrich_Nietzsche_187a.jpg](https://upload.wikimedia.org/wikipedia/commons/1/1c/Friedrich_Nietzsche_187a.jpg)"
+  },
+  {
+    "quote": "If you judge people, you have no time to love them.",
+    "author": "Mother Teresa",
+    "role": "Catholic Nun & Missionary",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/7/7f/Mother_Teresa](https://upload.wikimedia.org/wikipedia/commons/7/7f/Mother_Teresa)*%281971%29.jpg"
+  },
+  {
+    "quote": "It always seems impossible until it's done.",
+    "author": "Nelson Mandela",
+    "role": "Former President of South Africa",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/0/0d/Nelson_Mandela-2008](https://upload.wikimedia.org/wikipedia/commons/0/0d/Nelson_Mandela-2008)*%28edit%29.jpg"
+  },
+  {
+    "quote": "In the middle of difficulty lies opportunity.",
+    "author": "Albert Einstein",
+    "role": "Theoretical Physicist",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/d/d3/Albert_Einstein_Head.jpg](https://upload.wikimedia.org/wikipedia/commons/d/d3/Albert_Einstein_Head.jpg)"
+  },
+  {
+    "quote": "The secret of getting ahead is getting started.",
+    "author": "Mark Twain",
+    "role": "Writer & Humorist",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/0/0c/Mark_Twain_by_AF_Bradley.jpg](https://upload.wikimedia.org/wikipedia/commons/0/0c/Mark_Twain_by_AF_Bradley.jpg)"
+  },
+  {
+    "quote": "The greatest glory in living lies not in never falling, but in rising every time we fall.",
+    "author": "Nelson Mandela",
+    "role": "Former President of South Africa",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/0/0d/Nelson_Mandela-2008_%28edit%29.jpg](https://upload.wikimedia.org/wikipedia/commons/0/0d/Nelson_Mandela-2008_%28edit%29.jpg)"
+  },
+  {
+    "quote": "Life is what happens when you're busy making other plans.",
+    "author": "John Lennon",
+    "role": "Musician & Songwriter",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNbgTyICdQzSeCcAfPIk4VknPt7k3t-GWbtg&s"
+  },
+  {
+    "quote": "The only limit to our realization of tomorrow is our doubts of today.",
+    "author": "Franklin D. Roosevelt",
+    "role": "32nd President of the United States",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/5/5a/FDR_in_1933.jpg](https://upload.wikimedia.org/wikipedia/commons/5/5a/FDR_in_1933.jpg)"
+  },
+  {
+    "quote": "What lies behind us and what lies before us are tiny matters compared to what lies within us.",
+    "author": "Ralph Waldo Emerson",
+    "role": "Essayist & Philosopher",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/9/90/Ralph_Waldo_Emerson_ca1857_retouched.jpg](https://upload.wikimedia.org/wikipedia/commons/9/90/Ralph_Waldo_Emerson_ca1857_retouched.jpg)"
+  },
+  {
+    "quote": "Only in the darkness can you see the stars.",
+    "author": "Martin Luther King Jr.",
+    "role": "Civil Rights Leader",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/a/a3/Martin_Luther_King_Jr_NYWTS.jpg](https://upload.wikimedia.org/wikipedia/commons/a/a3/Martin_Luther_King_Jr_NYWTS.jpg)"
+  },
+  {
+    "quote": "To handle yourself, use your head; to handle others, use your heart.",
+    "author": "Eleanor Roosevelt",
+    "role": "Former First Lady of the United States",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/f/fd/Eleanor_Roosevelt_portrait_1933.jpg](https://upload.wikimedia.org/wikipedia/commons/f/fd/Eleanor_Roosevelt_portrait_1933.jpg)"
+  },
+  {
+    "quote": "It is never too late to be what you might have been.",
+    "author": "George Eliot",
+    "role": "Novelist",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/1/11/George_Eliot_c1860.jpg](https://upload.wikimedia.org/wikipedia/commons/1/11/George_Eliot_c1860.jpg)"
+  },
+  {
+    "quote": "If you want to go fast, go alone. If you want to go far, go together.",
+    "author": "African Proverb",
+    "role": "Proverb",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/6/6a/Africa_-](https://upload.wikimedia.org/wikipedia/commons/6/6a/Africa_-)*map*%281%29.png"
+  },
+  {
+    "quote": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
+    "author": "Aristotle",
+    "role": "Philosopher",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/1/19/Aristotle_Altemps_Inv8575.jpg](https://upload.wikimedia.org/wikipedia/commons/1/19/Aristotle_Altemps_Inv8575.jpg)"
+  },
+  {
+    "quote": "You must be the change you wish to see in the world.",
+    "author": "Mahatma Gandhi",
+    "role": "Indian Independence Leader",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/d/d1/Portrait_Gandhi.jpg](https://upload.wikimedia.org/wikipedia/commons/d/d1/Portrait_Gandhi.jpg)"
+  },
+  {
+    "quote": "One fails forward toward success.",
+    "author": "Charles Kettering",
+    "role": "Inventor & Engineer",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/0/0b/Charles_F](https://upload.wikimedia.org/wikipedia/commons/0/0b/Charles_F).*Kettering_1927.jpg"
+  },
+  {
+    "quote": "The only way to do great work is to love what you do.",
+    "author": "Steve Jobs",
+    "role": "Entrepreneur & Co-founder of Apple Inc.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpav1iIAD5EfBHc-QxBecROMSg5a8jouIN5Q&s"
+  },
+  {
+    "quote": "Do not pray for an easy life, pray for the strength to endure a difficult one.",
+    "author": "Bruce Lee",
+    "role": "Martial Artist & Actor",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/0/0f/Bruce_Lee_photo.jpg](https://upload.wikimedia.org/wikipedia/commons/0/0f/Bruce_Lee_photo.jpg)"
+  },
+  {
+    "quote": "The best revenge is massive success.",
+    "author": "Frank Sinatra",
+    "role": "Singer & Actor",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/1/10/Frank_Sinatra](https://upload.wikimedia.org/wikipedia/commons/1/10/Frank_Sinatra)*-*1960.jpg"
+  },
+  {
+    "quote": "A wise man will make more opportunities than he finds.",
+    "author": "Francis Bacon",
+    "role": "Philosopher & Statesman",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/7/7a/Sir_Francis_Bacon.jpg](https://upload.wikimedia.org/wikipedia/commons/7/7a/Sir_Francis_Bacon.jpg)"
+  },
+  {
+    "quote": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
+    "author": "Winston Churchill",
+    "role": "Prime Minister of the United Kingdom",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/1/1e/Sir_Winston_Churchill](https://upload.wikimedia.org/wikipedia/commons/1/1e/Sir_Winston_Churchill)*-_19086236948.jpg"
+  },
+  {
+    "quote": "The more I read, the more I acquire, the more certain I am that I know nothing.",
+    "author": "Voltaire",
+    "role": "Writer & Philosopher",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/0/01/Voltaire_by_Nicolas_de_Largilli%C3%A8re.jpg](https://upload.wikimedia.org/wikipedia/commons/0/01/Voltaire_by_Nicolas_de_Largilli%C3%A8re.jpg)"
+  },
+  {
+    "quote": "I have not failed. I've just found 10,000 ways that won't work.",
+    "author": "Thomas A. Edison",
+    "role": "Inventor & Businessman",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvetZil_dmplLox20uenENFmubob9-OIHWlg&s"
+  },
+  {
+    "quote": "Everything you've ever wanted is on the other side of fear.",
+    "author": "George Addair",
+    "role": "Real Estate Developer",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/6/65/Illustrative_portrait_unknown.jpg](https://upload.wikimedia.org/wikipedia/commons/6/65/Illustrative_portrait_unknown.jpg)"
+  },
+  {
+    "quote": "The true sign of intelligence is not knowledge but imagination.",
+    "author": "Albert Einstein",
+    "role": "Theoretical Physicist",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/d/d3/Albert_Einstein_Head.jpg](https://upload.wikimedia.org/wikipedia/commons/d/d3/Albert_Einstein_Head.jpg)"
+  },
+  {
+    "quote": "One day I will find the right words, and they will be simple.",
+    "author": "Jack Kerouac",
+    "role": "Writer",
+    "image": "[https://upload.wikimedia.org/wikipedia/commons/6/64/Jack_Kerouac_1959.jpg](https://upload.wikimedia.org/wikipedia/commons/6/64/Jack_Kerouac_1959.jpg)"
+  }
+]

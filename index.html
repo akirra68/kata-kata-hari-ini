@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Kata-Kata Hari Ini</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- Sidebar -->
+    <aside id="sidebar" class="sidebar" aria-hidden="true">
+        <div class="sidebar-header">
+            <h2>Favorit</h2>
+            <button id="close-sidebar" class="icon-btn" aria-label="Tutup sidebar">✖</button>
+        </div>
+        <ul id="fav-list" class="fav-list" aria-live="polite"></ul>
+    </aside>
+
+    <!-- App -->
+    <div id="app" class="app">
+        <!-- Navbar -->
+        <header class="topbar">
+            <a href="index.html" class="brand-link">Kata-Kata <span class="accent">Hari Ini</span></a>
+        </header>
+
+        <!-- Floating controls -->
+        <div class="floating-controls">
+            <button id="theme-toggle" aria-pressed="false" title="Toggle tema" class="icon-btn">🌙</button>
+            <button id="toggle-sidebar" class="icon-btn" aria-label="Buka sidebar">⭐</button>
+        </div>
+
+        <main class="main">
+            <!-- Spinner -->
+            <div id="spinner" class="spinner" aria-hidden="true"></div>
+
+            <!-- Card -->
+            <section class="card" id="quote-card" aria-live="polite">
+                <div class="author-photo-wrap">
+                    <img id="author-img" alt="Foto tokoh" />
+                </div>
+
+                <blockquote class="quote" id="quote">Klik tombol <strong>Generate</strong> untuk melihat quote.
+                </blockquote>
+
+                <div class="meta">
+                    <div>
+                        <div class="author" id="author"></div>
+                        <div class="role" id="role"></div>
+                    </div>
+                    <div class="actions">
+                        <button id="copy-btn" class="btn small">Copy</button>
+                        <button id="fav-btn" class="btn small">☆ Favorit</button>
+                    </div>
+                </div>
+
+                <div class="card-footer">
+                    <button id="generate-btn" class="btn primary">Generate Quote</button>
+                </div>
+            </section>
+        </main>
+
+        <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
