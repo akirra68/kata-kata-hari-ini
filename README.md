@@ -21,7 +21,8 @@ Berikut adalah beberapa tampilan dari website **Kata-Kata Hari Ini**:
 ![Sidebar Favorit](images/preview3.png)  
 *Sidebar yang menampilkan daftar kutipan favorit. Kutipan favorit dapat dibuka kembali ataupun dapat dihapus dari daftar favorit.*
 
-👉 [Live Demo on Netlify](https://kata-kata-hari-ini.netlify.app)  
+
+- 👉 [Live Demo on Netlify](https://katakata-hari-ini.netlify.app)  
 
 ---
 
